@@ -22,4 +22,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/aesira888/ByteByByte/tree/master/2301-match-substring-after-replacement) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/aesira888/ByteByByte/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
